@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+geopy
+fpdf
+plotly
+paho-mqtt
+requests
